@@ -1,0 +1,90 @@
+body {
+   background-color: #f7f7f7;
+   
+}
+
+h2 {
+  background-color: lightgray;
+  display: inline-block;
+  padding: 8px 15px;
+}
+
+
+.box img {
+  width: 120px;
+  height: auto;
+  margin-right: 10px;
+}
+.box {
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.box {
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.price {
+  font-weight: bold;
+  color: black;
+  margin-left: 10px;
+}
+
+
+
+.box2 img {
+  width: 120px;
+  height: auto;
+  margin-right: 10px;
+}
+.box2 {
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.box2 {
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.price2 {
+  font-weight: bold;
+  color: black;
+  margin-left: 10px;
+}
+
+
+
+.box3 img {
+  width: 120px;
+  height: auto;
+  margin-right: 10px;
+}
+.box3 {
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.box3 {
+  display: flex;
+  background-color: white;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+  padding: 10px;
+}
+.price3 {
+  font-weight: bold;
+  color: black;
+  margin-left: 10px;
+}
